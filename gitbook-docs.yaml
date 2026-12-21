@@ -1,0 +1,12 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: EvoRx Peptide Reference Library
+  structure:
+    - type: space
+      key: evorx-peptide-reference-library
+      title: EvoRx Peptide Reference Library
+      path: evorx-peptide-reference-library
+      default: true
+      content:
+        directory: ./
+        language: en
